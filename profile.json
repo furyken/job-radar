@@ -1,0 +1,22 @@
+{
+  "skills": {
+    "python": 3, "java": 2, "javascript": 2, "react": 2, "node": 2, "mongodb": 1, "mysql": 1,
+    "spring boot": 2, "git": 1, "docker": 1, "fastapi": 2, "automation": 3, "api": 1,
+    "machine learning": 2, "llm": 3, "ai": 2, "rag": 3, "c++": 1
+  },
+  "title_keywords": {
+    "software engineer": 4, "software developer": 4, "automation": 4, "ai engineer": 4,
+    "machine learning": 3, "backend": 3, "full stack": 3, "full-stack": 3, "fullstack": 3, "developer": 2,
+    "intern": 3, "junior": 3, "entry level": 3, "graduate": 3, "trainee": 3
+  },
+  "avoid_in_title": {
+    "senior": -4, "sr": -4, "staff": -4, "principal": -5, "lead": -3, "director": -6,
+    "head": -5, "manager": -4, "architect": -3, "sales": -8, "account executive": -8,
+    "recruiter": -8, "marketing": -6, "support": -4
+  },
+  "avoid_in_description": {
+    "10+ years": -4, "8+ years": -4, "7+ years": -3, "5+ years": -2
+  },
+  "allowed_locations": ["worldwide", "anywhere", "global", "pakistan", "asia", "apac"],
+  "min_score": 5
+}

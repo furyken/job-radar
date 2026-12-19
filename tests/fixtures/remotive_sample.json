@@ -1,0 +1,17 @@
+{
+  "job-count": 3,
+  "jobs": [
+    {"id": 10, "url": "https://remotive.com/remote-jobs/software-dev/backend-software-engineer-python-10",
+     "title": "Backend Software Engineer (Python)", "company_name": "Initech", "tags": ["python", "backend"],
+     "candidate_required_location": "Worldwide", "salary": "", "publication_date": "2026-12-17T08:00:00",
+     "description": "<div>Work with FastAPI and Docker.</div>"},
+    {"id": 11, "url": "https://remotive.com/remote-jobs/customer-service/support-11",
+     "title": "Customer Support Specialist", "company_name": "Hooli", "tags": ["support"],
+     "candidate_required_location": "Worldwide", "salary": "$30k", "publication_date": "2026-12-17T09:00:00",
+     "description": "<div>Answer tickets.</div>"},
+    {"id": 12, "url": "https://remotive.com/remote-jobs/qa/junior-qa-12",
+     "title": "Junior Developer", "company_name": "Globex", "tags": ["javascript"],
+     "candidate_required_location": "Europe, EMEA", "salary": "", "publication_date": "2026-12-17T10:00:00",
+     "description": "<div>Junior role in Europe.</div>"}
+  ]
+}
